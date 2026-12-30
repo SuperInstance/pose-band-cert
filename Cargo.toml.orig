@@ -1,0 +1,41 @@
+[package]
+name = "pose-band-cert"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.70"
+description = "Tolerance-band certificates for motion and pose edits: an edit to a declared quantised motion stream is certified to stay inside a declared per-channel band, computed with exact arithmetic. no_std+alloc."
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/SuperInstance/pose-band-cert"
+homepage = "https://crates.io/crates/pose-band-cert"
+documentation = "https://docs.rs/pose-band-cert"
+readme = "README.md"
+keywords = ["animation", "certificate", "tolerance", "fixed-point", "no-std"]
+categories = ["no-std", "game-development", "algorithms"]
+
+[lib]
+name = "pose_band_cert"
+path = "src/lib.rs"
+
+[[bin]]
+name = "wire-annex"
+path = "src/bin/wire_annex.rs"
+
+[features]
+default = []
+# implements std::error::Error for the error type
+std = ["honest-core/std", "motion-replay-cert/std", "bvh-canon/std"]
+
+[dependencies]
+honest-core = "0.1.1"
+interval-core = "0.1.2"
+fidelity-cert = "0.1.1"
+motion-replay-cert = "0.1.0"
+bvh-canon = "0.1.0"
+
+[dev-dependencies]
+
+[profile.test]
+opt-level = 2
+
+[profile.release]
+overflow-checks = true
