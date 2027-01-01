@@ -13,7 +13,7 @@
 edition = "2021"
 rust-version = "1.70"
 name = "pose-band-cert"
-version = "0.1.0"
+version = "0.1.1"
 build = false
 autolib = false
 autobins = false

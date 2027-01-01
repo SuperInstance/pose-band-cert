@@ -267,3 +267,13 @@ afterwards; none of them touched a band or a threshold.
    corpus leg is four files under one declared edit. A licensed set of real
    edit pairs — before and after — would let T2's original "≥200 clips" leg be
    run as written.
+
+## 10. Packaging patch 0.1.1
+
+The crate was root-gated and published as **0.1.0** on crates.io. Published
+0.1.0 declared `MIT OR Apache-2.0` and shipped no crate license text. This
+packaging patch is **0.1.1**: it ships `LICENSE-MIT` and `LICENSE-APACHE`
+(Copyright (c) 2026 Casey DiGennaro / SuperInstance) and leaves the
+manifest license field unchanged. The README already carried a `## Licence`
+section. No behavior changed. Published 0.1.0 measured **35/35** tests on
+stable and on MSRV 1.70; this patch must match that count.
